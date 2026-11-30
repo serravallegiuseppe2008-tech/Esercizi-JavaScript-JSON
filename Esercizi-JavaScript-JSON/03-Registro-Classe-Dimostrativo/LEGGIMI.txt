@@ -1,0 +1,55 @@
+CLASSE VIVA — REGISTRO DOCENTE
+Codice completo, con le stesse funzionalità della versione online.
+
+COME APRIRLO SUL MAC
+1. Estrai lo ZIP facendo doppio clic sul file scaricato.
+2. Apri la cartella Classe_Viva_Codice.
+3. Fai doppio clic su index.html. Se necessario: clic destro > Apri con > Google Chrome o Safari.
+4. Il gestionale si apre nel browser. Non servono installazioni né Internet.
+Tieni index.html, style.css e app.js nella stessa cartella.
+
+FUNZIONALITÀ
+- Panoramica della classe e attività recenti.
+- 20 alunni fittizi iniziali: nome, cognome, codice fiscale, data e luogo di nascita.
+- Inserimento, modifica ed eliminazione di alunni e relative schede.
+- Gestione delle materie: aggiunta, rinomina ed eliminazione.
+- Voti da 0 a 10, materia, data, tipo di prova e descrizione.
+- Scelta se ogni voto deve fare media oppure no.
+- Media generale e medie per materia nella scheda di ogni alunno.
+- Appello per data, assenze giornaliere, motivi e giustificazioni.
+- Comunicazioni per tutta la classe o per un singolo alunno.
+- Note disciplinari, osservazioni e note positive.
+- Ricerca, filtri e grafica adattabile a schermi piccoli.
+- Modifica di docente, classe e anno scolastico.
+- Esportazione e importazione di backup JSON.
+- Possibilità di svuotare il registro.
+
+DATI E SALVATAGGIO
+Le modifiche vengono salvate automaticamente nel browser e nel dispositivo utilizzati.
+Non sono salvate dentro i file del codice o in un database SQLite.
+Usa sempre lo stesso browser e conserva la cartella nello stesso percorso.
+Il comportamento del salvataggio dei file locali può variare tra browser:
+per conservare il tuo lavoro esporta regolarmente un backup.
+Non usare la navigazione in incognito. Cancellare i dati del browser può eliminare il registro.
+
+COME PORTARE QUI I DATI DEL SITO ONLINE
+1. Apri la versione online con il browser in cui hai inserito i dati:
+   https://classe-viva-registro.serravalleparrinello.chatgpt.site
+2. Vai in Impostazioni > Esporta backup.
+3. Apri index.html della cartella scaricata.
+4. Vai in Impostazioni > Importa backup e scegli il file JSON esportato.
+5. Conferma: i dati importati sostituiranno quelli presenti nella versione locale.
+Le due versioni non si sincronizzano automaticamente.
+
+FILE DEL PROGETTO
+index.html   Struttura della pagina e finestre di inserimento.
+style.css    Grafica, colori e adattamento a telefono/tablet.
+app.js       Dati di esempio, tutte le funzioni e salvataggio nel browser.
+LEGGIMI.txt  Queste istruzioni.
+
+NOTE
+I dati iniziali sono fittizi e modificabili. I codici fiscali DEMO non sono reali.
+Non vengono inviate email o notifiche a famiglie e alunni.
+Quando elimini un alunno, vengono eliminati anche i suoi voti, assenze, note
+ e comunicazioni personali. Eliminare una materia rimuove anche i suoi voti.
+Esporta un backup prima di eseguire eliminazioni importanti.
